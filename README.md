@@ -188,3 +188,19 @@ The dashboard will open in your browser.
 **Project:** Superstore Sales Analytics & Forecasting
 
 **Domain:** Data Analytics and Machine Learning
+## Dashboard Screenshots
+
+### 1. Dashboard Overview
+![Dashboard Overview](images/dashboard_overview.png)
+
+### 2. Sales Analysis
+![Sales Analysis](images/sales_forecast_analysis.png)
+
+### 3. Forecast Analysis
+![Forecast Analysis](images/forecast_results.png)
+
+### 4. customer segmentation
+![customer segmentation](images/customer_segmentation.png)
+
+### 4. monthly sales
+![monthly sales](images/monthly_sales.png)
